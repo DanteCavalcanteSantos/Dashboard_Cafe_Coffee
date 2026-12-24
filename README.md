@@ -4,6 +4,8 @@ Análise das exportações brasileiras de café com dados públicos do Cecafé e
 cobrindo 2023 e 2024: volume por bloco econômico, receita cambial, mix por tipo de grão e
 concentração portuária.
 
+![Dashboard do café brasileiro no Power BI](img/dashboard.png)
+
 ## Problema
 
 O café é uma das principais commodities de exportação do país, mas o dado público chega
